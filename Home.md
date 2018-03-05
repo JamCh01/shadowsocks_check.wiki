@@ -1,0 +1,1 @@
+如果需要更多的说明，烦请移步至[这里](https://jamchoi.cc/python/awesome-shadowsocks-check.html)
